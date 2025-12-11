@@ -1,13 +1,20 @@
 :root {
-    --primary-color: #3b82f6; /* Modern Blue */
-    --bg-color: #f8fafc; /* Slate 50 */
-    --item-bg: #ffffff;
-    --text-main: #1e293b; /* Slate 800 */
-    --text-secondary: #64748b; /* Slate 500 */
-    --border-color: #e2e8f0; /* Slate 200 */
-    --hover-bg: #f1f5f9; /* Slate 100 */
-    --shadow-sm: 0 1px 3px rgba(0,0,0,0.1), 0 1px 2px rgba(0,0,0,0.06);
-    --shadow-md: 0 4px 6px -1px rgba(0,0,0,0.1), 0 2px 4px -1px rgba(0,0,0,0.06);
+    --primary-color: #60a5fa;
+    /* Lighter Blue for dark mode */
+    --bg-color: #0f172a;
+    /* Very Dark Slate */
+    --item-bg: #1e293b;
+    /* Dark Slate */
+    --text-main: #f8fafc;
+    /* Off-white */
+    --text-secondary: #94a3b8;
+    /* Light Gray */
+    --border-color: #334155;
+    /* Slate Border */
+    --hover-bg: #334155;
+    /* Lighter Slate for hover */
+    --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.5), 0 1px 2px rgba(0, 0, 0, 0.3);
+    --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.5), 0 2px 4px -1px rgba(0, 0, 0, 0.3);
     --transition-speed: 0.3s;
 }
 
@@ -47,7 +54,8 @@ h1 {
     padding: 1rem 1rem 1rem 3rem;
     font-size: 1rem;
     border: 1px solid var(--border-color);
-    border-radius: 99px; /* Pill shape */
+    border-radius: 99px;
+    /* Pill shape */
     background-color: var(--item-bg);
     box-shadow: var(--shadow-sm);
     transition: all var(--transition-speed);
@@ -122,7 +130,8 @@ h1 {
     overflow: hidden;
     transition: max-height var(--transition-speed) ease-out, opacity var(--transition-speed) ease-out;
     opacity: 0;
-    border-top: 1px solid transparent; /* Prepare for border transition */
+    border-top: 1px solid transparent;
+    /* Prepare for border transition */
 }
 
 .faq-answer-content {
@@ -162,8 +171,13 @@ h1 {
 
 /* Deep link highlight animation */
 @keyframes highlight {
-    0% { background-color: rgba(59, 130, 246, 0.1); }
-    100% { background-color: var(--item-bg); }
+    0% {
+        background-color: rgba(59, 130, 246, 0.1);
+    }
+
+    100% {
+        background-color: var(--item-bg);
+    }
 }
 
 .faq-item.highlight {
